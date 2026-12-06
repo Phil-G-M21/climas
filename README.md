@@ -6,6 +6,20 @@ An ESP32 device watches the air for flammable gas (LPG, butane, propane), sounds
 
 The local alarm always works, with or without a plan or wifi. The subscription only covers the connected features: dashboard, history, calls, SMS and sharing.
 
+## Gallery
+
+| Current prototype | The app | Managing a device |
+|:---:|:---:|:---:|
+| <img src="media/prototype-oled-weather.jpg" width="260"> | <img src="media/app-home.jpg" width="260"> | <img src="media/app-manage-device.jpg" width="260"> |
+| ESP32 with the OLED showing weather for the location set in the app | Live readings, gas status and outdoor weather | Changing city and wifi from the phone |
+
+| v1 on the breadboard | CLIMAS v3 concept |
+|:---:|:---:|
+| <img src="media/v1-breadboard.jpg" width="260"> | <img src="media/climas-v3-render.jpg" width="260"> |
+| The first build, with a SIM800L for calls | Where the enclosure is heading |
+
+[Watch the prototype running (10 s video)](media/prototype-demo.mp4)
+
 ## What's in here
 
 | Folder | What it is |
